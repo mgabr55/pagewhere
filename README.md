@@ -1,3 +1,5 @@
+<img src="pictures/logo.png" alt="A teal Egyptian cat with yellow eyes, holding a page" width="150">
+
 # Pagewhere
 
 **Ask your own files. The right page comes to you.**
