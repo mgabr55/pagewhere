@@ -30,7 +30,7 @@ Start Pagewhere on your folder. Then:
 claude mcp add pagewhere -- "C:\path\to\pagewhere.exe" mcp "C:\path\to\your folder"
 ```
 
-Claude now looks up the right place first and opens only the file it needs. Other programs can connect in the same way, through MCP.
+Claude can now search your folder and gets the file, the page and the text. If it does not search by itself, write "look it up with pagewhere". Other programs can connect in the same way, through MCP.
 
 ## What it reads
 
