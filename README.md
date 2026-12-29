@@ -35,14 +35,18 @@ Then tell Claude something once:
 | You write | What happens |
 |---|---|
 | `remember: never push without asking me` | You are asked before each push, in every conversation of this project |
+| `remember: answer in at most 5 lines` | Each answer is checked, and written once more if it breaks the rule |
 | `remember: our shop is called Harbor Bikes` | Claude is told in each new conversation |
 | `what do you remember?` and `forget note 1` | You see the list and can drop things |
 
-- **New in 0.6: what you want is kept word for word.** Begin with a longer message, or write a list of what you want. Every later conversation in the same folder gets it again in your own words, not as a summary. Before, only the last conversation was passed on, and your first wishes were lost after two or three.
+- **New in 0.7: rules for the answer are counted.** A length in lines, sentences or words, words you don't want to read, no emojis, a fixed start or end. Claude knows your rule but forgets it in long work, so the program counts for you.
+- **What you want is kept word for word.** Begin with a longer message, or write a list of what you want. Every later conversation in the same folder gets it again in your own words, not as a summary. Before, only the last conversation was passed on, and your first wishes were lost after two or three.
 - **Clear a long conversation without fear.** The next one in the same folder knows what you asked, which files were changed and where the work stopped.
 - **The right page comes with your question.** If Pagewhere has read the folder, Claude gets the fitting place in your own files. When nothing fits, it stays quiet.
 
 In my last trial I sent 20 messages to real Claude conversations. It helped in all 7 messages where it should, stopped all 3 forbidden steps, and didn't disturb the normal work. That's one trial by the maker, so please try it yourself.
+
+For 0.7 I let three Claude models work on a small project with the rule "answer in at most 5 lines". With 0.6.1 they broke it in 6 of 30 answers, with 0.7 in none of 30. The program stepped in 3 times. You may see the first answer before the corrected one, and each correction uses a little more of your limit.
 
 For 0.6 I told Claude in the first conversation how a page should look, and asked for the page only in the fifth. With 0.5 the wishes were lost in all 3 runs. With 0.6 the title, the colour and the phone number were right in all 3 runs, and 6 unrelated questions got normal answers. A small trial again, with one made-up project.
 

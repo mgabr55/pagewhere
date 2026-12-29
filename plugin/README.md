@@ -8,6 +8,7 @@ Write to Claude:
 |---|---|
 | `remember: never push without asking me` | You are asked before each push, in every conversation of this project |
 | `remember: our shop is called Harbor Bikes` | Claude is told in each new conversation |
+| `remember: answer in at most 5 lines` | Each answer is checked. If it breaks the rule, Claude has to write it once more |
 | `remember everywhere: write to me in Arabic` | The same for all your projects |
 | `what do you remember?` | Shows the list |
 | `forget note 1` or `forget message 1` | Drops one |
@@ -20,7 +21,21 @@ If the program has read this folder, Claude also gets the fitting page of your o
 
 The plugin brings the free program, for up to 125 million tokens of text (about 500 MB). **With more than that you need the full version**, 0.6.1 or newer: start it once with your licence, and the plugin asks it by itself. If you move the full version to another folder, start it once more.
 
+## Rules for the answer
+
+Claude knows your rules, but in long work it forgets them. So the program counts for you. It understands, in English:
+
+- a length: `answer in at most 5 lines` (also words or sentences)
+- words you don't want: `never say "great question"`
+- `no emojis`
+- a fixed start or end: `end every answer with "Next:"`
+
+When you keep such a rule, you see at once what is checked. Code blocks don't count. Anything else, such as "answer briefly", is told to Claude and not checked, and so is a rule with "if", "when" or "unless".
+
 ## What it can't do
+
+- You may see the first answer before the corrected one comes. Claude gets one chance for each of your messages, then the answer stays as it is. Each correction uses a little more of your limit.
+- It can't check whether an answer is true.
 
 - Windows 11 only. Tried on one computer so far.
 - It checks a note only when the note clearly forbids something, and it looks at Claude's edit tools and at commands. A script that Claude writes and starts can get around it. It is a reminder with a question, not a lock.
