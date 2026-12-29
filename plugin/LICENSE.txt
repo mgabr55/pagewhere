@@ -1,0 +1,41 @@
+Terms for the free test copy of Pagewhere
+==============================================
+
+Between you and Mohamed Gabr, Egypt, the maker of the program ("I", "me").
+Questions: https://github.com/mgabr55/pagewhere/issues (public, please write nothing private there).
+
+1. What you may do
+   You may use this test copy free of charge, at home and at work, to find out whether the program is right for you. You may
+   pass on the whole folder, unchanged and for free.
+
+2. What you may not do
+   You may not sell or rent the program, offer it as a service to others, change it, or remove these terms or the notices in
+   THIRD-PARTY.txt. You may not work around the limit of the test copy. Rights that the law gives you and that a contract
+   cannot take away stay as they are.
+
+3. The limit
+   The test copy holds 125 million tokens of text for one Windows user. For more there is a paid version with its own terms.
+
+4. Your files and notes
+   The program works on your computer. I get neither your files, your questions nor your notes, and no information about how you
+   use it. If you connect the program with an AI such as Claude, the places and notes it gives to that AI go to the maker of the
+   AI, under their terms.
+
+5. No promises
+   You get the test copy for free and as it is. It can have faults, it can miss a file or show the wrong one. Do not rely on
+   it alone for decisions that matter, and keep copies of your files. A note such as "never delete without asking me" makes the
+   program ask in many cases, not in all. It is no protection against damage.
+
+6. If something goes wrong
+   As far as the law allows, I do not pay for damage that comes from using the test copy. This does not limit what the law
+   does not allow to be limited, for example damage done on purpose.
+
+7. End
+   You can stop at any time and delete the program. If you break these terms, you may not use it any longer.
+
+8. Law
+   The law of Egypt applies, and the courts of Egypt decide.
+
+The program and its name belong to me. Data from others in it has its own licences, see THIRD-PARTY.txt.
+
+Version of these terms: 29 December 2026, for Pagewhere 0.5.0.
