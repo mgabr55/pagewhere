@@ -76,6 +76,13 @@ Which one would you use? Or what is missing? [Write it here](../../issues). Issu
 
 ## Free and paid
 
-The test copy is free at home and at work, up to about 500 MB of text. Full versions for one person and for teams are planned and will be paid.
+The test copy is free at home and at work, up to about 500 MB of text.
+
+The full version has no limit. You pay once, and all versions up to 1.0 are included:
+
+- [For one person, 29 USD](https://mgabr55.itch.io/pagewhere), on up to 3 of your own computers
+- [For five people in one office, 119 USD](https://mgabr55.itch.io/pagewhere-five). Each has their own copy, and nothing is shared between them
+
+The plugin for Claude Code still uses the free copy inside. Above about 500 MB of text it brings no pages from your files yet. A version that shares files in a team doesn't exist yet.
 
 Made by Mohamed Gabr, Egypt, with the help of AI tools.
