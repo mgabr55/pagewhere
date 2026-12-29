@@ -83,6 +83,6 @@ The full version has no limit. You pay once, and all versions up to 1.0 are incl
 - [For one person, 29 USD](https://mgabr55.itch.io/pagewhere), on up to 3 of your own computers
 - [For five people in one office, 119 USD](https://mgabr55.itch.io/pagewhere-five). Each has their own copy, and nothing is shared between them
 
-The plugin for Claude Code still uses the free copy inside. Above about 500 MB of text it brings no pages from your files yet. A version that shares files in a team doesn't exist yet.
+The plugin for Claude Code brings the free copy. Above about 500 MB of text it asks your full version (0.6.1 or newer) by itself: start the full version once with your licence. A version that shares files in a team doesn't exist yet.
 
 Made by Mohamed Gabr, Egypt, with the help of AI tools.

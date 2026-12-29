@@ -18,6 +18,8 @@ You can also clear a long conversation. The next one in the same folder knows wh
 
 If the program has read this folder, Claude also gets the fitting page of your own files with your question.
 
+The plugin brings the free program, for up to 125 million tokens of text (about 500 MB). **With more than that you need the full version**, 0.6.1 or newer: start it once with your licence, and the plugin asks it by itself. If you move the full version to another folder, start it once more.
+
 ## What it can't do
 
 - Windows 11 only. Tried on one computer so far.
