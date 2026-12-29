@@ -38,10 +38,13 @@ Then tell Claude something once:
 | `remember: our shop is called Harbor Bikes` | Claude is told in each new conversation |
 | `what do you remember?` and `forget note 1` | You see the list and can drop things |
 
+- **New in 0.6: what you want is kept word for word.** Begin with a longer message, or write a list of what you want. Every later conversation in the same folder gets it again in your own words, not as a summary. Before, only the last conversation was passed on, and your first wishes were lost after two or three.
 - **Clear a long conversation without fear.** The next one in the same folder knows what you asked, which files were changed and where the work stopped.
 - **The right page comes with your question.** If Pagewhere has read the folder, Claude gets the fitting place in your own files. When nothing fits, it stays quiet.
 
 In my last trial I sent 20 messages to real Claude conversations. It helped in all 7 messages where it should, stopped all 3 forbidden steps, and didn't disturb the normal work. That's one trial by the maker, so please try it yourself.
+
+For 0.6 I told Claude in the first conversation how a page should look, and asked for the page only in the fifth. With 0.5 the wishes were lost in all 3 runs. With 0.6 the title, the colour and the phone number were right in all 3 runs, and 6 unrelated questions got normal answers. A small trial again, with one made-up project.
 
 It's a reminder with a question, not a lock: a script that Claude writes and starts can get around a rule. [What it keeps and where](plugin/README.md).
 

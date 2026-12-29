@@ -1,7 +1,7 @@
 {
   "name": "pagewhere",
-  "version": "0.5.0",
-  "description": "Never say it twice: Claude remembers what you told it, asks before it breaks your rule, and knows where you stopped. Windows 11, offline.",
+  "version": "0.6.0",
+  "description": "Never say it twice: Claude keeps what you want word for word, asks before it breaks your rule, and knows where you stopped. Windows 11, offline.",
   "author": { "name": "Mohamed Gabr" },
   "homepage": "https://github.com/mgabr55/pagewhere",
   "repository": "https://github.com/mgabr55/pagewhere",

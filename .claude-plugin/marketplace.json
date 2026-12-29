@@ -8,7 +8,7 @@
     {
       "name": "pagewhere",
       "source": "./plugin",
-      "description": "Claude remembers what you told it, asks before it breaks your rule, and knows where you stopped. Windows 11, offline."
+      "description": "Claude keeps what you want word for word, asks before it breaks your rule, and knows where you stopped. Windows 11, offline."
     }
   ]
 }

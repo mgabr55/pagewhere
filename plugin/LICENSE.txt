@@ -38,4 +38,4 @@ Questions: https://github.com/mgabr55/pagewhere/issues (public, please write not
 
 The program and its name belong to me. Data from others in it has its own licences, see THIRD-PARTY.txt.
 
-Version of these terms: 29 December 2026, for Pagewhere 0.5.0.
+Version of these terms: 29 December 2026, for Pagewhere 0.6.0.

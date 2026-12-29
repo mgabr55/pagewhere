@@ -10,9 +10,11 @@ Write to Claude:
 | `remember: our shop is called Harbor Bikes` | Claude is told in each new conversation |
 | `remember everywhere: write to me in Arabic` | The same for all your projects |
 | `what do you remember?` | Shows the list |
-| `forget note 1` | Drops one |
+| `forget note 1` or `forget message 1` | Drops one |
 
 You can also clear a long conversation. The next one in the same folder knows what you asked, which files were changed and where the work stopped.
+
+**What you want for the whole work is kept word for word.** When you begin with a longer message, or write a list of what you want, every later conversation in this folder gets it again in your own words. The newest three are kept, up to about 2,500 letters each, and Claude gets about 4,000 letters of them (fewer in Arabic). A short wish in the middle of a conversation is not kept this way: write `remember: ...` for that. When nobody has worked in the folder for 14 days, nothing is told.
 
 If the program has read this folder, Claude also gets the fitting page of your own files with your question.
 
@@ -25,7 +27,7 @@ If the program has read this folder, Claude also gets the fitting page of your o
 
 ## Your data
 
-Notes, your last requests, names of changed files and the end of the last answer are kept on your computer in `%LOCALAPPDATA%\Pagewhere\memory`, not encrypted. The program makes no connection to the internet. What Claude is told from it goes to Anthropic, like everything else you write to Claude. Text that looks like a password or key is replaced by `***`, but not every secret can be recognised.
+Notes, your last requests, your newest three longer messages about each project, names of changed files and the end of the last answer are kept on your computer in `%LOCALAPPDATA%\Pagewhere\memory`, not encrypted. The program makes no connection to the internet. What Claude is told from it goes to Anthropic, like everything else you write to Claude. Text that looks like a password or key is replaced by `***`, but not every secret can be recognised.
 
 To remove everything, uninstall the plugin and delete that folder.
 
