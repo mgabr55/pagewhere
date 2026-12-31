@@ -15,6 +15,8 @@ Write to Claude:
 
 You can also clear a long conversation. The next one in the same folder knows what you asked, which files were changed and where the work stopped.
 
+**Git worktrees belong together.** Notes you keep with `remember:` count in every worktree of the same repository. Where the work stopped stays with each worktree, so parallel tasks do not mix.
+
 **What you want for the whole work is kept word for word.** When you begin with a longer message, or write a list of what you want, every later conversation in this folder gets it again in your own words. The newest three are kept, up to about 2,500 letters each, and Claude gets about 4,000 letters of them (fewer in Arabic). A short wish in the middle of a conversation is not kept this way: write `remember: ...` for that. When nobody has worked in the folder for 14 days, nothing is told.
 
 If the program has read this folder, Claude also gets the fitting page of your own files with your question.

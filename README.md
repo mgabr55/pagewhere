@@ -39,6 +39,7 @@ Then tell Claude something once:
 | `remember: our shop is called Harbor Bikes` | Claude is told in each new conversation |
 | `what do you remember?` and `forget note 1` | You see the list and can drop things |
 
+- **New in 0.7.1: Git worktrees share your notes.** Before, a rule kept in the main folder did not count in its worktrees. Thanks to the person on X who asked.
 - **New in 0.7: rules for the answer are counted.** A length in lines, sentences or words, words you don't want to read, no emojis, a fixed start or end. Claude knows your rule but forgets it in long work, so the program counts for you.
 - **What you want is kept word for word.** Begin with a longer message, or write a list of what you want. Every later conversation in the same folder gets it again in your own words, not as a summary. Before, only the last conversation was passed on, and your first wishes were lost after two or three.
 - **Clear a long conversation without fear.** The next one in the same folder knows what you asked, which files were changed and where the work stopped.
