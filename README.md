@@ -39,6 +39,7 @@ Then tell Claude something once:
 | `remember: our shop is called Harbor Bikes` | Claude is told in each new conversation |
 | `what do you remember?` and `forget note 1` | You see the list and can drop things |
 
+- **New in 0.7.3: a question also finds words that mean the same.** Ask for the cost and it finds the price, ask for a holiday and it finds the vacation. It knows about 100 groups of office words, in English and a few in Arabic.
 - **New in 0.7.1: Git worktrees share your notes.** Before, a rule kept in the main folder did not count in its worktrees. Since 0.7.2 a fresh worktree at the path of a removed one does not hear about the old task. Thanks to the person on X who asked.
 - **New in 0.7: rules for the answer are counted.** A length in lines, sentences or words, words you don't want to read, no emojis, a fixed start or end. Claude knows your rule but forgets it in long work, so the program counts for you.
 - **What you want is kept word for word.** Begin with a longer message, or write a list of what you want. Every later conversation in the same folder gets it again in your own words, not as a summary. Before, only the last conversation was passed on, and your first wishes were lost after two or three.
@@ -61,7 +62,7 @@ Word, Excel, PowerPoint, PDF, text, web pages and source code. It is made for En
 
 ## What it can't do yet
 
-- It finds words, not meanings. "Holiday" does not find "vacation".
+- It finds words, not meanings. It knows common office words that mean the same, and misses the rest. In my newest test with 10 everyday questions it found 7 (the version before: 6).
 - It can't read scanned pages or files with a password.
 - It can miss a file. In my own test with 50 new questions, the right file was in the first five answers 41 times.
 - The first reading of a large folder can take minutes. You can already search while it reads.
